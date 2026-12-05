@@ -1,10 +1,10 @@
 ## Đạt Kurai (`DatKurai`)
 
-**Freelance AI Systems & GPU Optimization Engineer** · AMD ROCm/HIP, multi-GPU inference, MoE quantization & Linux hardware bring-up
+**Freelance Software Developer & AI Systems Engineer** · C++, Python, AMD ROCm/HIP, multi-GPU inference & Linux hardware bring-up
 
 [GitHub (`@tuandat3019`)](https://github.com/tuandat3019) · [Hugging Face (`DatKurai`)](https://huggingface.co/DatKurai) · [Facebook (`datkurai`)](https://facebook.com/datkurai) · [Email](mailto:tuandat3019@gmail.com) · Vietnam
 
-I'm **Đạt Kurai** (also known as **`DatKurai`**), focused on low-level LLM inference performance on consumer and workstation AMD GPUs (`gfx906`, `gfx1030`, `gfx1032`), speculative multi-GPU pipelines, expert-pruned MoE quantization, and Linux kernel driver recovery. Every optimization is benchmarked on real silicon — dead ends documented alongside the wins.
+I'm **Đạt Kurai** (also known as **`DatKurai`**) — a freelance software developer and AI systems engineer. Alongside building production software, backend/CLI tooling, and automation workflows, I specialize in low-level LLM inference optimization on consumer and workstation AMD GPUs (`gfx906`, `gfx1030`, `gfx1032`), speculative multi-GPU pipelines, expert-pruned MoE quantization, and Linux kernel driver recovery. Every optimization is benchmarked on real silicon — dead ends documented alongside the wins.
 
 ---
 
@@ -51,7 +51,8 @@ Active contributor to **Strata**, an open-source C++/CUDA/HIP inference engine f
 
 ### Availability & Contact
 
-Available for **freelance & technical consulting** on:
+Available for **freelance development & technical consulting** on:
+- **Software & tooling development** — custom applications, backend/API services, CLI/automation tools, and production Python/C++ systems
 - **LLM inference optimization** — AMD ROCm/HIP (`gfx906`/`gfx1030`/`gfx1032`), multi-GPU speculative pipelines, KV/FlashAttention tuning, and low-bit MoE quantization/pruning
 - **Local AI deployment** — reproducible Windows/Linux inference & ComfyUI/3D pipelines on consumer/workstation GPUs
 - **Linux hardware bring-up** — kernel/DKMS driver patching and firmware recovery
