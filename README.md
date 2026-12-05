@@ -1,10 +1,10 @@
 ## Đạt Kurai (`DatKurai`)
 
-**Freelance Software Developer & AI Systems Engineer** · C++, Python, AMD ROCm/HIP, multi-GPU inference & Linux hardware bring-up
+**Freelance Software Developer & AI Systems Engineer** · Java, ColdFusion/Lucee, JS/Node.js, Python, C++ · AMD ROCm/HIP & Linux
 
 [GitHub (`@tuandat3019`)](https://github.com/tuandat3019) · [Hugging Face (`DatKurai`)](https://huggingface.co/DatKurai) · [Facebook (`datkurai`)](https://facebook.com/datkurai) · [Email](mailto:tuandat3019@gmail.com) · Vietnam
 
-I'm **Đạt Kurai** (also known as **`DatKurai`**) — a freelance software developer and AI systems engineer. Alongside building production software, backend/CLI tooling, and automation workflows, I specialize in low-level LLM inference optimization on consumer and workstation AMD GPUs (`gfx906`, `gfx1030`, `gfx1032`), speculative multi-GPU pipelines, expert-pruned MoE quantization, and Linux kernel driver recovery. Every optimization is benchmarked on real silicon — dead ends documented alongside the wins.
+I'm **Đạt Kurai** (also known as **`DatKurai`**) — a freelance software developer and AI systems engineer. I build full-stack web apps, backend services, and automation tooling across **Java**, **ColdFusion / Lucee**, **JavaScript / Node.js**, **Python**, and **C++**, while also working deep in the stack on AMD ROCm/HIP LLM inference optimization (`gfx906`, `gfx1030`, `gfx1032`), speculative multi-GPU pipelines, MoE quantization, and Linux kernel driver recovery. Every optimization is benchmarked on real silicon — dead ends documented alongside the wins.
 
 ---
 
@@ -18,6 +18,8 @@ Active contributor to **Strata**, an open-source C++/CUDA/HIP inference engine f
 | [#1184](https://github.com/Niko1221/Strata/pull/1184) | Shipped `v0.1.45` (`main`, co-authored) | **AMD HIP multi-GPU & resident RAM**: added `STRATA_PRIMARY_DEVICE` ordinal selection, helper-GPU caching alongside resident RAM mode, and `gfx1032` build target support. |
 | [#1573](https://github.com/Niko1221/Strata/pull/1573) | Shipped `v0.1.42` | **Memory-safe session snapshots (`--session-save-reclaim`)**: reclaims retained K/V, parked conversations, and unpinned checkpoints before retrying SAVE admission under tight host RAM. |
 | [#1224](https://github.com/Niko1221/Strata/pull/1224) / [#1730](https://github.com/Niko1221/Strata/pull/1730) | Community patches | Windows AMD GPU telemetry via **ADLX** (load, VRAM, temp, power; community-validated on RX 7900 XTX/XT) and experimental **Windows `gfx906` / HIP 5.7** build enablement. |
+
+Also contributed 5 merged PRs to the [**PresideCMS** (Lucee / ColdFusion)](https://github.com/pixl8/Preside-CMS) open-source ecosystem ([Preside-CMS #706](https://github.com/pixl8/Preside-CMS/pull/706), [#707](https://github.com/pixl8/Preside-CMS/pull/707), [#708](https://github.com/pixl8/Preside-CMS/pull/708), [preside-ext-elasticsearch #10](https://github.com/pixl8/preside-ext-elasticsearch/pull/10), [Preside-Documentation #19](https://github.com/pixl8/Preside-Documentation/pull/19)).
 
 ---
 
@@ -43,8 +45,9 @@ Active contributor to **Strata**, an open-source C++/CUDA/HIP inference engine f
 
 ### Technical Stack & Lab
 
-- **Core:** `C++`, `HIP / ROCm`, `CUDA`, `Python`, `Linux Kernel / DKMS`, `CMake`, `PowerShell`
-- **Focus:** Multi-GPU speculative decoding, FlashAttention & KV quantization, MoE expert pruning/caching, ZLUDA/HIP Windows bring-up
+- **Software & Web:** `Java`, `ColdFusion / CFML (Lucee · PresideCMS)`, `JavaScript`, `Node.js`, `Python`, `C++`, `REST APIs`, `Elasticsearch`
+- **AI / GPU & Systems:** `HIP / ROCm`, `CUDA`, `ZLUDA`, `Linux Kernel / DKMS`, `CMake`, `PowerShell`
+- **Focus:** Full-stack & backend development, multi-GPU speculative decoding, FlashAttention & KV quantization, MoE expert pruning/caching, Windows/Linux AI pipelines
 - **Hardware Testbed:** AMD Radeon RX 6800 (`gfx1030`) · AMD Radeon Pro VII / Instinct MI50 (`gfx906`) · Windows 11 + Ubuntu Linux
 
 ---
@@ -52,7 +55,7 @@ Active contributor to **Strata**, an open-source C++/CUDA/HIP inference engine f
 ### Availability & Contact
 
 Available for **freelance development & technical consulting** on:
-- **Software & tooling development** — custom applications, backend/API services, CLI/automation tools, and production Python/C++ systems
+- **Full-stack & backend development** — web platforms, enterprise CMS/APIs, automation & CLI tooling in **Java**, **ColdFusion / Lucee**, **JavaScript / Node.js**, **Python**, and **C++**
 - **LLM inference optimization** — AMD ROCm/HIP (`gfx906`/`gfx1030`/`gfx1032`), multi-GPU speculative pipelines, KV/FlashAttention tuning, and low-bit MoE quantization/pruning
 - **Local AI deployment** — reproducible Windows/Linux inference & ComfyUI/3D pipelines on consumer/workstation GPUs
 - **Linux hardware bring-up** — kernel/DKMS driver patching and firmware recovery
