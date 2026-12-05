@@ -1,8 +1,8 @@
 ## Đạt Kurai (`DatKurai`)
 
-**AI Systems & GPU Optimization Engineer** · AMD ROCm/HIP, multi-GPU inference, MoE quantization & Linux hardware bring-up
+**Freelance AI Systems & GPU Optimization Engineer** · AMD ROCm/HIP, multi-GPU inference, MoE quantization & Linux hardware bring-up
 
-[GitHub (`@tuandat3019`)](https://github.com/tuandat3019) · [Hugging Face (`DatKurai`)](https://huggingface.co/DatKurai) · Vietnam
+[GitHub (`@tuandat3019`)](https://github.com/tuandat3019) · [Hugging Face (`DatKurai`)](https://huggingface.co/DatKurai) · [Facebook (`datkurai`)](https://facebook.com/datkurai) · Vietnam
 
 I'm **Đạt Kurai** (also known as **`DatKurai`**), focused on low-level LLM inference performance on consumer and workstation AMD GPUs (`gfx906`, `gfx1030`, `gfx1032`), speculative multi-GPU pipelines, expert-pruned MoE quantization, and Linux kernel driver recovery. Every optimization is benchmarked on real silicon — dead ends documented alongside the wins.
 
