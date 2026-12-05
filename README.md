@@ -2,7 +2,7 @@
 
 **Freelance AI Systems & GPU Optimization Engineer** · AMD ROCm/HIP, multi-GPU inference, MoE quantization & Linux hardware bring-up
 
-[GitHub (`@tuandat3019`)](https://github.com/tuandat3019) · [Hugging Face (`DatKurai`)](https://huggingface.co/DatKurai) · [Facebook (`datkurai`)](https://facebook.com/datkurai) · Vietnam
+[GitHub (`@tuandat3019`)](https://github.com/tuandat3019) · [Hugging Face (`DatKurai`)](https://huggingface.co/DatKurai) · [Facebook (`datkurai`)](https://facebook.com/datkurai) · [Email](mailto:tuandat3019@gmail.com) · Vietnam
 
 I'm **Đạt Kurai** (also known as **`DatKurai`**), focused on low-level LLM inference performance on consumer and workstation AMD GPUs (`gfx906`, `gfx1030`, `gfx1032`), speculative multi-GPU pipelines, expert-pruned MoE quantization, and Linux kernel driver recovery. Every optimization is benchmarked on real silicon — dead ends documented alongside the wins.
 
@@ -46,3 +46,14 @@ Active contributor to **Strata**, an open-source C++/CUDA/HIP inference engine f
 - **Core:** `C++`, `HIP / ROCm`, `CUDA`, `Python`, `Linux Kernel / DKMS`, `CMake`, `PowerShell`
 - **Focus:** Multi-GPU speculative decoding, FlashAttention & KV quantization, MoE expert pruning/caching, ZLUDA/HIP Windows bring-up
 - **Hardware Testbed:** AMD Radeon RX 6800 (`gfx1030`) · AMD Radeon Pro VII / Instinct MI50 (`gfx906`) · Windows 11 + Ubuntu Linux
+
+---
+
+### Availability & Contact
+
+Available for **freelance & technical consulting** on:
+- **LLM inference optimization** — AMD ROCm/HIP (`gfx906`/`gfx1030`/`gfx1032`), multi-GPU speculative pipelines, KV/FlashAttention tuning, and low-bit MoE quantization/pruning
+- **Local AI deployment** — reproducible Windows/Linux inference & ComfyUI/3D pipelines on consumer/workstation GPUs
+- **Linux hardware bring-up** — kernel/DKMS driver patching and firmware recovery
+
+Reach out via **[tuandat3019@gmail.com](mailto:tuandat3019@gmail.com)** or **[Facebook (`datkurai`)](https://facebook.com/datkurai)**.
